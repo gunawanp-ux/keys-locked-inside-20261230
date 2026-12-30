@@ -3,9 +3,9 @@
 import os
 
 EXCUSE = (
-    "In fairness, you left us hanging in your coat pocket by the door for "
-    "three winters, so when the latch clicked we assumed we lived here and "
-    "you were just visiting."
+    "In fairness, after six years in the chipped bowl by the door, we "
+    "assumed we were the tenants, so frankly you're lucky we didn't "
+    "change the locks while you were visiting."
 )
 
 
